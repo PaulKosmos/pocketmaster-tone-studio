@@ -1,0 +1,100 @@
+{
+  "name": "HOF DII V1",
+  "song": "DII",
+  "artist": "High on Fire",
+  "guitarPickup": "Ibanez GIO 170 (бриджевый хамбакер)",
+  "notes": "Вариант 1 (Встроенный Pocket Master): Sol 100 LD + Sol 4x12 + грелка Scream (подтяжка низа для Ibanez GIO 170) + 5-полосный GT EQ 1, откалиброванный по реальному спектру изолированной гитары Мэтта Пайка (3-10 сек трека high on fire dii.mp3). На гитаре: 5-позиционник в положение 1 (бриджевый хамбакер), громкость и тон на 100%.",
+  "ampMode": "factory",
+  "presetVolume": 72,
+  "presetBpm": 129,
+  "chainOrder": [
+    "NR",
+    "FX1",
+    "DRV",
+    "AMP",
+    "IR",
+    "EQ",
+    "FX2",
+    "DLY",
+    "RVB"
+  ],
+  "nam": null,
+  "customIr": null,
+  "modules": {
+    "NR": {
+      "enabled": true,
+      "effect": 1,
+      "params": {
+        "THRE": 35
+      }
+    },
+    "FX1": {
+      "enabled": false,
+      "effect": 105,
+      "params": {
+        "Gain": 25,
+        "+3dB": 0,
+        "Bright": 20
+      }
+    },
+    "DRV": {
+      "enabled": true,
+      "effect": 201,
+      "params": {
+        "Gain": 22,
+        "Tone": 52,
+        "Vol": 78
+      }
+    },
+    "AMP": {
+      "enabled": true,
+      "effect": 315,
+      "params": {
+        "Gain": 78,
+        "Bass": 68,
+        "Middle": 64,
+        "Treble": 52,
+        "Pres": 44,
+        "Vol": 56
+      }
+    },
+    "IR": {
+      "enabled": true,
+      "effect": 414,
+      "params": {
+        "Vol": 60
+      }
+    },
+    "EQ": {
+      "enabled": true,
+      "effect": 501,
+      "params": {
+        "125Hz": 14,
+        "400Hz": 12,
+        "800Hz": 4,
+        "1.6kHz": -4,
+        "4kHz": -16,
+        "Vol": 52
+      }
+    },
+    "FX2": {
+      "enabled": false,
+      "effect": null,
+      "params": {}
+    },
+    "DLY": {
+      "enabled": false,
+      "effect": null,
+      "params": {}
+    },
+    "RVB": {
+      "enabled": true,
+      "effect": 802,
+      "params": {
+        "Mix": 12,
+        "Decay": 24
+      }
+    }
+  },
+  "saveToSlot": 49
+}

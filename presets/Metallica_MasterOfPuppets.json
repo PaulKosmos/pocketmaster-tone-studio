@@ -1,0 +1,96 @@
+{
+  "name": "MasterPup",
+  "song": "Master of Puppets",
+  "artist": "Metallica",
+  "guitarPickup": "Ibanez GIO 170 (бриджевый хамбакер)",
+  "notes": "Metallica — Master of Puppets (1986, исправленный и выровненный по громкости): плотный, собранный Mesa-характер Calif DualM + грелка Scream (для хлёсткого даунпикинга) + кабинет Dual 4x12 + музыкальная V-кривая Хэтфилда на GT EQ 1 (-14 на 800Hz вместо пустого перевыреза). Бриджевый хамбакер (поз. 1), родной строй E Standard!",
+  "ampMode": "factory",
+  "presetVolume": 72,
+  "presetBpm": 212,
+  "chainOrder": [
+    "NR",
+    "FX1",
+    "DRV",
+    "AMP",
+    "IR",
+    "EQ",
+    "FX2",
+    "DLY",
+    "RVB"
+  ],
+  "nam": null,
+  "customIr": null,
+  "modules": {
+    "NR": {
+      "enabled": true,
+      "effect": 1,
+      "params": {
+        "THRE": 42
+      }
+    },
+    "FX1": {
+      "enabled": false,
+      "effect": null,
+      "params": {}
+    },
+    "DRV": {
+      "enabled": true,
+      "effect": 201,
+      "params": {
+        "Gain": 15,
+        "Tone": 58,
+        "Vol": 78
+      }
+    },
+    "AMP": {
+      "enabled": true,
+      "effect": 317,
+      "params": {
+        "Gain": 74,
+        "Bass": 62,
+        "Middle": 48,
+        "Treble": 64,
+        "Pres": 54,
+        "Vol": 56
+      }
+    },
+    "IR": {
+      "enabled": true,
+      "effect": 415,
+      "params": {
+        "Vol": 60
+      }
+    },
+    "EQ": {
+      "enabled": true,
+      "effect": 501,
+      "params": {
+        "125Hz": 10,
+        "400Hz": -2,
+        "800Hz": -14,
+        "1.6kHz": 6,
+        "4kHz": -8,
+        "Vol": 54
+      }
+    },
+    "FX2": {
+      "enabled": false,
+      "effect": null,
+      "params": {}
+    },
+    "DLY": {
+      "enabled": false,
+      "effect": null,
+      "params": {}
+    },
+    "RVB": {
+      "enabled": true,
+      "effect": 802,
+      "params": {
+        "Mix": 10,
+        "Decay": 18
+      }
+    }
+  },
+  "saveToSlot": 47
+}

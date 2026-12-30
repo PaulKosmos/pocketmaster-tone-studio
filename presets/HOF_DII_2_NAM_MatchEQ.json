@@ -1,0 +1,109 @@
+{
+  "name": "HOF DII V2",
+  "song": "DII",
+  "artist": "High on Fire",
+  "guitarPickup": "Ibanez GIO 170 (бриджевый хамбакер)",
+  "notes": "Вариант 2 (NAM + Match-EQ IR): Живой захват Soldano SLO-100 + V30 (.nam -> .clo в Clone 1) + минимально-фазовый Match-EQ импульс (User IR 1), рассчитанный точно по изолированной гитаре Мэтта Пайка (3-10 сек high on fire dii.mp3) + грелка Scream под бриджевый хамбакер Ibanez GIO 170. На гитаре: бриджевый хамбакер (положение 1), ручки на максимум.",
+  "ampMode": "clone",
+  "presetVolume": 74,
+  "presetBpm": 129,
+  "chainOrder": [
+    "NR",
+    "FX1",
+    "DRV",
+    "AMP",
+    "IR",
+    "EQ",
+    "FX2",
+    "DLY",
+    "RVB"
+  ],
+  "nam": {
+    "namPath": "downloads/nam/Soldano_SLO100_V30-SLO1-3.nam",
+    "cloPath": "downloads/clo_cache/Soldano_SLO100_V30-SLO1-3.clo",
+    "cloneSlot": 0,
+    "cloneName": "SLO100 V30",
+    "isFullRig": true
+  },
+  "customIr": {
+    "wavPath": "downloads/ir/HOF_DII_MatchEQ_SLO_V30.wav",
+    "irSlot": 0,
+    "irName": "HOF DII EQ"
+  },
+  "modules": {
+    "NR": {
+      "enabled": true,
+      "effect": 1,
+      "params": {
+        "THRE": 35
+      }
+    },
+    "FX1": {
+      "enabled": false,
+      "effect": 105,
+      "params": {
+        "Gain": 25,
+        "+3dB": 0,
+        "Bright": 20
+      }
+    },
+    "DRV": {
+      "enabled": true,
+      "effect": 201,
+      "params": {
+        "Gain": 24,
+        "Tone": 50,
+        "Vol": 76
+      }
+    },
+    "Clone": {
+      "enabled": true,
+      "effect": 901,
+      "params": {
+        "Gain": 68,
+        "Vol": 62,
+        "Bass": 58,
+        "Middle": 56,
+        "Treble": 46
+      }
+    },
+    "IR": {
+      "enabled": true,
+      "effect": 416,
+      "params": {
+        "Vol": 60
+      }
+    },
+    "EQ": {
+      "enabled": false,
+      "effect": 501,
+      "params": {
+        "125Hz": 0,
+        "400Hz": 0,
+        "800Hz": 0,
+        "1.6kHz": 0,
+        "4kHz": 0,
+        "Vol": 50
+      }
+    },
+    "FX2": {
+      "enabled": false,
+      "effect": null,
+      "params": {}
+    },
+    "DLY": {
+      "enabled": false,
+      "effect": null,
+      "params": {}
+    },
+    "RVB": {
+      "enabled": true,
+      "effect": 802,
+      "params": {
+        "Mix": 12,
+        "Decay": 24
+      }
+    }
+  },
+  "saveToSlot": 50
+}

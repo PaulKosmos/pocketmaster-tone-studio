@@ -1,0 +1,109 @@
+{
+  "name": "Stricken",
+  "song": "Stricken",
+  "artist": "Disturbed",
+  "guitarPickup": "Ibanez GIO 170 (бриджевый хамбакер)",
+  "notes": "Disturbed — Stricken: живой NAM Diezel Herbert Mk1 + V30 (Clone 2) + студийный полирующий IR (User IR 2) + жёсткий Gate (46) и грелка Scream для фирменных отрывистых палм-мьютов Дэна Донегана. На Ibanez GIO 170: бриджевый хамбакер (поз. 1). Оригинал в Drop C# — можешь включить в Педалборде виртуальный Drop Tune (-2 или -3)!",
+  "ampMode": "clone",
+  "presetVolume": 74,
+  "presetBpm": 172,
+  "chainOrder": [
+    "NR",
+    "FX1",
+    "DRV",
+    "AMP",
+    "IR",
+    "EQ",
+    "FX2",
+    "DLY",
+    "RVB"
+  ],
+  "nam": {
+    "namPath": "downloads/nam/Diezel_Herbert_V30-Herb-4.nam",
+    "cloPath": "downloads/clo_cache/Diezel_Herbert_V30-Herb-4.clo",
+    "cloneSlot": 1,
+    "cloneName": "Diezel V30",
+    "isFullRig": true
+  },
+  "customIr": {
+    "wavPath": "downloads/ir/Stricken_TightPolish_IR.wav",
+    "irSlot": 1,
+    "irName": "StrickPol"
+  },
+  "modules": {
+    "NR": {
+      "enabled": true,
+      "effect": 1,
+      "params": {
+        "THRE": 46
+      }
+    },
+    "FX1": {
+      "enabled": false,
+      "effect": 105,
+      "params": {
+        "Gain": 20,
+        "+3dB": 0,
+        "Bright": 20
+      }
+    },
+    "DRV": {
+      "enabled": true,
+      "effect": 201,
+      "params": {
+        "Gain": 16,
+        "Tone": 60,
+        "Vol": 82
+      }
+    },
+    "Clone": {
+      "enabled": true,
+      "effect": 902,
+      "params": {
+        "Gain": 66,
+        "Vol": 62,
+        "Bass": 58,
+        "Middle": 44,
+        "Treble": 52
+      }
+    },
+    "IR": {
+      "enabled": true,
+      "effect": 417,
+      "params": {
+        "Vol": 60
+      }
+    },
+    "EQ": {
+      "enabled": true,
+      "effect": 501,
+      "params": {
+        "125Hz": 8,
+        "400Hz": -4,
+        "800Hz": -14,
+        "1.6kHz": 6,
+        "4kHz": -8,
+        "Vol": 54
+      }
+    },
+    "FX2": {
+      "enabled": false,
+      "effect": null,
+      "params": {}
+    },
+    "DLY": {
+      "enabled": false,
+      "effect": null,
+      "params": {}
+    },
+    "RVB": {
+      "enabled": true,
+      "effect": 802,
+      "params": {
+        "Mix": 10,
+        "Decay": 18
+      }
+    }
+  },
+  "saveToSlot": 46
+}

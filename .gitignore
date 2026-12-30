@@ -1,0 +1,38 @@
+# Secrets & personal user configuration (NEVER commit!)
+settings.json
+.env
+*.env
+
+# Copyrighted personal reference audio & third-party clones
+exm/
+refs/
+
+# Downloaded / cached third-party models & temporary uploads/previews
+downloads/*
+!downloads/ir/
+downloads/ir/*
+!downloads/ir/HOF_DII_MatchEQ_SLO_V30.wav
+!downloads/ir/Stricken_TightPolish_IR.wav
+
+# Python environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Frontend dependencies & build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# PyInstaller build / release outputs
+build/
+dist/
+release/
+*.spec
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

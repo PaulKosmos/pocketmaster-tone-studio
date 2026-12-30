@@ -1,0 +1,105 @@
+{
+  "name": "NothingCln",
+  "song": "Nothing Else Matters (Clean)",
+  "artist": "Metallica",
+  "guitarPickup": "Ibanez GIO 170 (нэк / поз. 4)",
+  "notes": "Metallica — Nothing Else Matters (чистый перебор): тот самый легендарный Roland JC-120 (Jazz 120) + Jazz 2x12 + аналоговый хорус A-Chorus + мягкий компрессор COMP 1 + глубокий Hall реверб. На Ibanez GIO 170 переключи 5-позиционник в положение 4 (нэк+мидл) или 5 (нэковый хамбакер) — строй E Standard, звучит один в один!",
+  "ampMode": "factory",
+  "presetVolume": 72,
+  "presetBpm": 142,
+  "chainOrder": [
+    "NR",
+    "FX1",
+    "DRV",
+    "AMP",
+    "IR",
+    "EQ",
+    "FX2",
+    "DLY",
+    "RVB"
+  ],
+  "nam": null,
+  "customIr": null,
+  "modules": {
+    "NR": {
+      "enabled": false,
+      "effect": 1,
+      "params": {
+        "THRE": 15
+      }
+    },
+    "FX1": {
+      "enabled": true,
+      "effect": 101,
+      "params": {
+        "Sustain": 42,
+        "Vol": 64
+      }
+    },
+    "DRV": {
+      "enabled": false,
+      "effect": null,
+      "params": {}
+    },
+    "AMP": {
+      "enabled": true,
+      "effect": 305,
+      "params": {
+        "Vol": 62,
+        "Bass": 58,
+        "Middle": 52,
+        "Treble": 62,
+        "Bright": 42
+      }
+    },
+    "IR": {
+      "enabled": true,
+      "effect": 408,
+      "params": {
+        "Vol": 60
+      }
+    },
+    "EQ": {
+      "enabled": true,
+      "effect": 501,
+      "params": {
+        "125Hz": 6,
+        "400Hz": -4,
+        "800Hz": 0,
+        "1.6kHz": 4,
+        "4kHz": 6,
+        "Vol": 52
+      }
+    },
+    "FX2": {
+      "enabled": true,
+      "effect": 106,
+      "params": {
+        "Depth": 48,
+        "Rate": 0.6,
+        "Tone": 58,
+        "Sync": 0
+      }
+    },
+    "DLY": {
+      "enabled": true,
+      "effect": 701,
+      "params": {
+        "Mix": 15,
+        "Time": 420,
+        "F.Back": 22,
+        "Sync": 0,
+        "Trail": 1
+      }
+    },
+    "RVB": {
+      "enabled": true,
+      "effect": 803,
+      "params": {
+        "Mix": 30,
+        "Decay": 58
+      }
+    }
+  },
+  "saveToSlot": 48
+}
