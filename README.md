@@ -1,24 +1,38 @@
 # PocketMaster Tone Studio
 
-**Desktop studio controller, NAM-to-Clone converter, TONE3000 browser, Studio Cab Match IR generator, and MCP AI Agent bridge for the Sonicake Pocket Master.**
+**Clone & recreate any song's guitar tone directly on your Sonicake Pocket Master.**
 
+Give it a **song name** or drop a **real audio track** — PocketMaster Tone Studio breaks down the rig, converts real **Neural Amp Modeler (`.nam`)** tube amp captures into Pocket Master clones, captures the studio EQ/cabinet imprint from the actual recording (**Studio Cab Match IR**), dials all 9 effect blocks for *your* specific guitar and pickups, and loads the finished tone onto your pedal in one click.
+
+> *Клонируй и воссоздавай гитарный звук любой песни прямо на **Sonicake Pocket Master**: введи название трека или загрузи аудиофайл → приложение подберёт и сконвертирует живой ламповый `.nam`-захват, снимет частотный слепок гитары с реальной записи (Studio Cab Match IR), настроит все 9 блоков под твою гитару и зальёт готовый пресет в педаль за один клик.*
+>
 > *Unofficial open-source community project. Not affiliated with, endorsed by, or sponsored by Sonicake or TONE3000. All brand and amplifier names belong to their respective owners.*
 
 ![PocketMaster Tone Studio — Obsidian Dark](docs/screenshots/pedalboard-dark.png)
 
 ---
 
-## Features / Возможности
+## How Tone Cloning Works / Как создаётся звук песни
 
-- **Live USB-MIDI Signal Chain (`Педалборд`):** Real-time bidirectional control over all 9 Sonicake Pocket Master blocks (`NR`, `FX1`, `DRV`, `AMP / Clone`, `IR`, `EQ`, `FX2`, `DLY`, `RVB`), Factory AMP ↔ NAM Clone switching, tactile 3D rotary knobs, 5-band vertical Graphic EQ, 1-click **Virtual Drop Tune (`FX2 Pitch`: E → Eb / D / C# / C)**, and real-world gear prototype guides.
-- **Fast `.nam` → `.clo` Converter + Free NAM Catalog:** Vectorized NumPy/SciPy Wiener-Hammerstein converter (classic WaveNet & v0.7 SlimmableContainer) with audio preview and direct upload to `Clone 1–5`. Includes 10+ curated free open-source NAM captures (no API key required!).
-- **TONE3000 OAuth 2.0 PKCE Integration:** Sign in securely with your **Publishable Key (`t3k_pub_...`)** — browse, search, open the interactive TONE3000 picker, or paste any `tone3000.com/tones/...` link to convert & upload straight to your pedal. *(Your Secret Key is never needed.)*
-- **Song Tone & Studio Cab Match (`Тон песни`):**
-  - Generate full 9-block song rigs by song title using local **Ollama / LM Studio**, cloud **Gemini / OpenAI**, or the built-in **offline engine**.
-  - Drop any MP3 / M4A / WAV / FLAC track, select 5–15 seconds of guitar riff on the interactive waveform, analyze BPM & spectrum, and synthesize a loudness-normalized 512-tap **Studio Cab Match IR** directly into `User IR 1–5`.
-- **Editable Preset Library & Guitar Profiles (`Пресеты` & `Мои гитары`):** Volume-matched song presets with 1-click loudness normalization, inline editor, JSON import/export, and multi-guitar profile switcher in the top bar.
-- **Built-in MCP Server for External AI Agents:** Exposes `http://127.0.0.1:8742/mcp` so **Antigravity**, **Claude Code**, **Codex**, or **Cursor** can inspect your connected Pocket Master, dial custom tones, and upload presets directly on request.
-- **Themes & Languages:** **Obsidian (Dark)** & **Ceramic (Light)** themes + **RU / DE / EN** interface.
+1. **Choose a Song — by Title or Audio File (`Тон песни` / `Song Tone`)**
+   - **By Name:** Enter any artist & song (e.g. *Metallica — Master of Puppets*, *High on Fire — DII*, *Disturbed — Stricken*) + pick your guitar & pickups. The built-in AI Tone Engineer (local **Ollama / LM Studio**, **Gemini / OpenAI**, or built-in offline engine) builds the full 9-block signal chain.
+   - **By Audio Track:** Drop any **MP3 / M4A / WAV / FLAC**, highlight 5–15 seconds of the guitar riff on the interactive waveform, and analyze its exact gain character, BPM, and 7-band tonal balance.
+2. **Clone Real Tube Amps (`.nam` → `.clo`) & Match the Studio Recording**
+   - Pull real **Neural Amp Modeler (`.nam`)** captures from the **built-in free catalog (no API key)**, **TONE3000** (OAuth 2.0 PKCE), or local `.nam` files and convert them on CPU into hardware-ready Pocket Master `.clo` clones with audio preview.
+   - Generate a loudness-normalized 512-tap **Studio Cab Match IR** comparing the isolated song guitar against your amp and upload it straight into `User IR 1–5`.
+3. **Upload, Play & Tweak Live Over USB-MIDI**
+   - Load the complete rig (NAM Clone + Cab Match IR + all 9 blocks + unified preset volume) onto your Pocket Master in one click, tweak tactile 3D knobs & 5-band Graphic EQ live, or flip on **Virtual Drop Tune (`FX2 Pitch`)** to jam down-tuned songs without retuning strings.
+   - **Bonus — AI Agent Control (MCP):** Connect **Antigravity**, **Claude Code**, **Codex**, or **Cursor** via the built-in MCP server (`http://127.0.0.1:8742/mcp`) and simply ask your agent to craft, refine, and upload custom song tones live.
+
+---
+
+## Key Features / Основные возможности
+
+- **Song Tone Cloning & Studio Cab Match:** Create accurate song rigs from song titles or real audio clips with interactive waveform selection and loudness-normalized User IR matching.
+- **Fast `.nam` → `.clo` Converter + Free NAM Catalog + TONE3000:** Vectorized NumPy/SciPy Wiener-Hammerstein converter (classic WaveNet & v0.7 SlimmableContainer), 10+ built-in free amp captures (Soldano SLO-100, Diezel Herbert, Mesa Mark IV, Peavey 5150, Marshall JCM800/JMP, Orange OD120, Fryette), plus full TONE3000 OAuth search, picker, and URL import.
+- **Minimalist Responsive Signal Chain (`Педалборд`):** Live two-way USB-MIDI control of all 9 Pocket Master blocks (`NR`, `FX1`, `DRV`, `AMP / Clone`, `IR`, `EQ`, `FX2`, `DLY`, `RVB`), Factory ↔ NAM Clone toggle, 3D knurled knobs, 5-band vertical Graphic EQ, 1-click Virtual Drop Tune, and real-world gear prototype guides for all 110+ effects.
+- **Editable Preset Library & Multi-Guitar Profiles:** Unified volume calibration across presets (`Match Volumes`), inline preset editor, JSON import/export, and clickable top-bar guitar/pickup switcher.
+- **Obsidian (Dark) & Ceramic (Light) Themes + RU / DE / EN UI.**
 
 | Ceramic Light Theme | Preset Library |
 |---|---|
@@ -29,7 +43,7 @@
 ## Quick Start (Windows `.exe`) / Быстрый запуск
 
 1. Download **`PocketMasterToneStudio-v3.1-Windows.zip`** from the **[Releases](../../releases)** page and unzip it anywhere.
-2. Connect your **Sonicake Pocket Master** via USB *(make sure official Sonicake Manager is closed so the Windows MIDI port is free)*.
+2. Connect your **Sonicake Pocket Master** via USB *(close official Sonicake Manager so the Windows MIDI port is free)*.
 3. Run **`PocketMasterToneStudio.exe`** and click **Connect USB** (`Подключить USB`).
 
 > **Note about Windows SmartScreen:** Because this open-source `.exe` is not signed with a paid commercial code-signing certificate, Windows Defender SmartScreen may show *"Windows protected your PC"* on first launch. Click **More info → Run anyway** (*Подробнее → Выполнить в любом случае*), or build from source below.
