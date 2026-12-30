@@ -34,9 +34,9 @@ Give it a **song name** or drop a **real audio track** — PocketMaster Tone Stu
 - **Editable Preset Library & Multi-Guitar Profiles:** Unified volume calibration across presets (`Match Volumes`), inline preset editor, JSON import/export, and clickable top-bar guitar/pickup switcher.
 - **Obsidian (Dark) & Ceramic (Light) Themes + RU / DE / EN UI.**
 
-| Ceramic Light Theme | Preset Library |
+| Ceramic Light Theme | Song Tone Cloning & Studio Cab Match |
 |---|---|
-| ![Ceramic Light](docs/screenshots/pedalboard-light.png) | ![Presets](docs/screenshots/presets.png) |
+| ![Ceramic Light](docs/screenshots/pedalboard-light.png) | ![Song Tone](docs/screenshots/song-tone.png) |
 
 ---
 
